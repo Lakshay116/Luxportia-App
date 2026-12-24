@@ -1,3 +1,4 @@
+import './src/theme/applyGlobalFont';
 import { registerRootComponent } from 'expo';
 
 import App from './App';
